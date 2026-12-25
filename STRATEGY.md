@@ -50,3 +50,5 @@ greedy upper bounds (cost more than the search they saved).
   combination search.
 - Synthetic hard batches, U=40 M=64, 20 instances each: subset size 4 ->
   107 ms, size 5 -> 200 ms, size 7 -> 201 ms, size 8 -> 431 ms.
+
+Validated locally before submission.
